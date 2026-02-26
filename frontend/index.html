@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Sarkar setu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="main-nav">
+  <div class="nav-left">
+    <span class="logo"><img src="f80e5ec2-fdfd-4ff0-b7a5-ccc1b8ad859d.jpg" height="110px"></span>
+    <bold><span class="title"><h1>Sarkar Setu</h1></span></span></bold>
+  </div>
+
+  <button id="darkToggle" class="dark-btn">🌙</button>
+</nav>
+<!-- HERO SECTION WITH CARTOON -->
+<section class="hero-section">
+
+  <div class="hero-text">
+    <h1>
+      Find Government Schemes Easily <br>
+      <span class="hindi">सरकारी योजनाएं आसानी से खोजें</span>
+    </h1>
+    <p>
+      Discover central & state government schemes based on your profile.
+    </p>
+  </div>
+
+  <div class="hero-image">
+    <img src="https://assets.thehansindia.com/h-upload/2021/10/13/1117111-welfare.webp" alt="Government Illustration">
+  </div>
+
+</section>
+<!-- STEP INDICATOR -->
+<div class="steps">
+  <div class="step active" id="step1">1️⃣ Category</div>
+  <div class="step" id="step2">2️⃣ State</div>
+  <div class="step" id="step3">3️⃣ About You</div>
+  <div class="step" id="step4">4️⃣ Result</div>
+</div>
+
+<!-- SCREEN 1 : CATEGORY -->
+<div class="screen active" id="selectionScreen">
+  <h2>Who are you looking for? <br> आप किसके लिए योजना ढूंढ रहे हैं?</h2>
+
+  <div class="category-list">
+    <div class="category-card" onclick="selectCategory(this,'Farmer')">
+  <img src="https://cdn-icons-png.flaticon.com/512/3063/3063820.png" class="card-icon">
+  👨‍🌾 Farmer / किसान
+</div>
+    <div class="category-card" onclick="selectCategory(this,'Woman')"> <img src="https://cdn-icons-png.flaticon.com/512/2922/2922561.png" class="card-icon">👩Woman / महिला</div>
+    <div class="category-card" onclick="selectCategory(this,'Student')"><img src="https://cdn-icons-png.flaticon.com/512/3135/3135755.png" class="card-icon">🎓 Student / छात्र</div>
+    <div class="category-card" onclick="selectCategory(this,'Senior')"><img src="https://cdn-icons-png.flaticon.com/512/4140/4140048.png" class="card-icon">👴 Senior Citizen / वरिष्ठ नागरिक</div>
+    <div class="category-card" onclick="selectCategory(this,'Entrepreneur')"><imag src="https://cdn-icons-png.flaticon.com/512/1995/1995574.png" class="card-icon">💼 Entrepreneur / उद्यमी</div>
+    <div class="category-card" onclick="selectCategory(this,'BPL')"><img src="https://cdn-icons-png.flaticon.com/512/1946/1946488.png" class="card-icon">🏠 BPL Family / बीपीएल परिवार</div>
+  </div>
+</div>
+
+<!-- SCREEN 2 : STATE -->
+
+<div class="screen" id="stateScreen">
+  <h2>Which state do you live in? <br> आप किस राज्य में रहते हैं?</h2>
+
+  <div class="category-list">
+    <div class="category-card" onclick="selectState(this,'Andhra Pradesh')">📍 Andhra Pradesh</div>
+    <div class="category-card" onclick="selectState(this,'Arunachal Pradesh')">📍 Arunachal Pradesh</div>
+    <div class="category-card" onclick="selectState(this,'Assam')">📍 Assam</div>
+    <div class="category-card" onclick="selectState(this,'Bihar')">📍 Bihar</div>
+    <div class="category-card" onclick="selectState(this,'Chhattisgarh')">📍 Chhattisgarh</div>
+    <div class="category-card" onclick="selectState(this,'Goa')">📍 Goa</div>
+    <div class="category-card" onclick="selectState(this,'Gujarat')">📍 Gujarat</div>
+    <div class="category-card" onclick="selectState(this,'Haryana')">📍 Haryana</div>
+    <div class="category-card" onclick="selectState(this,'Himachal Pradesh')">📍 Himachal Pradesh</div>
+    <div class="category-card" onclick="selectState(this,'Jharkhand')">📍 Jharkhand</div>
+    <div class="category-card" onclick="selectState(this,'Karnataka')">📍 Karnataka</div>
+    <div class="category-card" onclick="selectState(this,'Kerala')">📍 Kerala</div>
+    <div class="category-card" onclick="selectState(this,'Madhya Pradesh')">📍 Madhya Pradesh</div>
+    <div class="category-card" onclick="selectState(this,'Maharashtra')">📍 Maharashtra</div>
+    <div class="category-card" onclick="selectState(this,'Manipur')">📍 Manipur</div>
+    <div class="category-card" onclick="selectState(this,'Meghalaya')">📍 Meghalaya</div>
+    <div class="category-card" onclick="selectState(this,'Mizoram')">📍 Mizoram</div>
+    <div class="category-card" onclick="selectState(this,'Nagaland')">📍 Nagaland</div>
+    <div class="category-card" onclick="selectState(this,'Odisha')">📍 Odisha</div>
+    <div class="category-card" onclick="selectState(this,'Punjab')">📍 Punjab</div>
+    <div class="category-card" onclick="selectState(this,'Rajasthan')">📍 Rajasthan</div>
+    <div class="category-card" onclick="selectState(this,'Sikkim')">📍 Sikkim</div>
+    <div class="category-card" onclick="selectState(this,'Tamil Nadu')">📍 Tamil Nadu</div>
+    <div class="category-card" onclick="selectState(this,'Telangana')">📍 Telangana</div>
+    <div class="category-card" onclick="selectState(this,'Tripura')">📍 Tripura</div>
+    <div class="category-card" onclick="selectState(this,'Uttar Pradesh')">📍 Uttar Pradesh</div>
+    <div class="category-card" onclick="selectState(this,'Uttarakhand')">📍 Uttarakhand</div>
+    <div class="category-card" onclick="selectState(this,'West Bengal')">📍 West Bengal</div>
+  </div>
+
+  <button class="back-btn" onclick="goBackToCategory()">⬅ Back</button>
+</div>
+
+
+<!-- SCREEN 3 : ABOUT YOU -->
+<div class="screen" id="formScreen">
+
+  <div class="form-card">
+
+    <h1 class="big-heading">
+      A Bit About You <br>
+      <span class="hindi">आपके बारे में थोड़ा सा</span>
+    </h1>
+
+    <p id="selectedTitle" class="selected-info"></p>
+
+    <div class="input-group">
+      <label>Annual Family Income <br> वार्षिक पारिवारिक आय</label>
+      <select id="income">
+        <option value="">-- Select Income --</option>
+        <option value="below50">Below ₹50,000</option>
+        <option value="50-1">₹50,000 - ₹1 Lakh</option>
+        <option value="1-3">₹1 Lakh - ₹3 Lakh</option>
+        <option value="3-5">₹3 Lakh - ₹5 Lakh</option>
+        <option value="above5">Above ₹5 Lakh</option>
+      </select>
+    </div>
+
+    <div class="input-group">
+      <label>Do you have a Ration Card? <br> क्या आपके पास राशन कार्ड है?</label>
+      <select id="ration">
+        <option value="">-- Select Option --</option>
+        <option value="yes">Yes / हाँ</option>
+        <option value="no">No / नहीं</option>
+      </select>
+    </div>
+
+    <div class="button-group">
+      <button onclick="checkEligibility()">Check Schemes</button>
+      <button class="back-btn" onclick="goBackToState()">⬅ Back</button>
+    </div>
+
+  </div>
+
+</div>
+
+<!-- SCREEN 4 : RESULT -->
+
+<div class="screen" id="resultScreen">
+
+  <h2 class="result-heading">
+    Eligible Government Schemes <br>
+    <span class="hindi">आपके लिए उपलब्ध सरकारी योजनाएं</span>
+  </h2>
+
+  <div id="schemesContainer" class="schemes-container">
+    <!-- Schemes will be injected here -->
+  </div>
+
+  <button class="back-btn" onclick="goBackToForm()">⬅ Back</button>
+
+</div>
+<div class="ai-box" id="ai-${schemeId}">
+  🤖 योजना की आसान जानकारी लोड हो रही है...
+</div>
+
+
+
+<footer class="main-footer">
+
+  <div class="footer-top">
+    <h3>Government Scheme Finder Portal</h3>
+    <p>Empowering Citizens with Easy Access to Government Schemes</p>
+  </div>
+
+  <div class="footer-links">
+    <div>
+      <h4>Quick Links</h4>
+      <p>Home</p>
+      <p>About</p>
+      <p>Contact</p>
+    </div>
+
+    <div>
+      <h4>Support</h4>
+      <p>Email: support@govfinder.in</p>
+      <p>Helpline: 1800-000-000</p>
+    </div>
+
+    <div>
+      <h4>Disclaimer</h4>
+      <p>This is a demo educational project.</p>
+      <p>Not an official government website.</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    © 2026 Government Scheme Finder | Designed by Sakshi
+  </div>
+<section class="bottom-illustration">
+  <img src="https://images.cdn.kukufm.com/f:webp/https://s3.ap-south-1.amazonaws.com/kukufm/channel_icons/a21f56c0f8734eaeb3bc891246889d04.png"height="250" width="50 alt="Citizens Illustration">
+</section>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
